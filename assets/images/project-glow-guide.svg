@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Glow Guide preview illustration">
+  <defs>
+    <linearGradient id="gg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#134E4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#gg-bg)"/>
+  <circle cx="560" cy="60" r="110" fill="#2DD4BF" fill-opacity="0.12"/>
+  <circle cx="90" cy="310" r="120" fill="#F59E0B" fill-opacity="0.10"/>
+  <rect x="56" y="42" width="528" height="276" rx="14" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="56" y="42" width="528" height="38" rx="14" fill="#F0EEE9"/>
+  <rect x="56" y="66" width="528" height="14" fill="#F0EEE9"/>
+  <circle cx="80" cy="61" r="5" fill="#EF4444" fill-opacity="0.7"/>
+  <circle cx="98" cy="61" r="5" fill="#F59E0B" fill-opacity="0.7"/>
+  <circle cx="116" cy="61" r="5" fill="#10B981" fill-opacity="0.7"/>
+  <rect x="148" y="54" width="220" height="14" rx="7" fill="#E2E0D8"/>
+  <rect x="80" y="102" width="128" height="190" rx="8" fill="#F8F7F4" stroke="#E2E0D8"/>
+  <rect x="96" y="122" width="96" height="12" rx="6" fill="#0F766E"/>
+  <rect x="96" y="150" width="84" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="96" y="170" width="76" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="96" y="190" width="90" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="96" y="210" width="68" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="228" y="102" width="158" height="88" rx="8" fill="#CCFBF1" stroke="#99F6E4"/>
+  <rect x="244" y="120" width="94" height="10" rx="5" fill="#0F766E"/>
+  <rect x="244" y="140" width="122" height="8" rx="4" fill="#0D9488" fill-opacity="0.5"/>
+  <rect x="244" y="156" width="86" height="8" rx="4" fill="#0D9488" fill-opacity="0.35"/>
+  <rect x="402" y="102" width="158" height="88" rx="8" fill="#FEF3C7" stroke="#FDE68A"/>
+  <rect x="418" y="120" width="88" height="10" rx="5" fill="#B45309"/>
+  <rect x="418" y="140" width="116" height="8" rx="4" fill="#D97706" fill-opacity="0.45"/>
+  <rect x="418" y="156" width="76" height="8" rx="4" fill="#D97706" fill-opacity="0.35"/>
+  <rect x="228" y="206" width="332" height="86" rx="8" fill="#F8F7F4" stroke="#E2E0D8"/>
+  <text x="244" y="236" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#14191F">Glow Guide · Skincare &amp; Admin Panel</text>
+  <text x="244" y="258" font-family="monospace" font-size="11" fill="#4B5563">ASP.NET · SQL Server · HTML/CSS/JS</text>
+  <rect x="244" y="268" width="132" height="10" rx="5" fill="#0F766E" fill-opacity="0.25"/>
+</svg>

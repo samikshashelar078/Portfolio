@@ -1,0 +1,83 @@
+{
+  "profile": {
+    "fullName": "Samiksha Sushant Shelar",
+    "displayName": "Samiksha Shelar",
+    "headline": "MCA Student | Software Developer | Web Developer",
+    "location": "Maharashtra, India",
+    "email": "samikshashelar078@email.com",
+    "emailVerificationNote": "Listed as samikshashelar078@email.com in resume (verify domain if needed).",
+    "phone": "+91-7448205405",
+    "github": "https://github.com/samikshashelar078",
+    "linkedin": "https://www.linkedin.com/in/samiksha-shelar-688359367/",
+    "languagesSpoken": ["English", "Hindi", "Marathi"],
+    "summary": "Motivated and detail-oriented MCA student with a strong academic background and hands-on experience in software and web application development. Proficient in Python, Java, C, C++, C#, ASP.NET, SQL Server, HTML, CSS, and JavaScript. Passionate about solving real-world problems and eager to begin a career as a Software Developer."
+  },
+  "skills": {
+    "programmingLanguages": ["Python", "Java", "C", "C++", "C#"],
+    "webTechnologies": ["HTML5", "CSS3", "JavaScript", "ASP.NET Web Forms"],
+    "databases": ["SQL Server", "MySQL"],
+    "frameworksAndAI": [".NET Framework", "AI Basics", "Machine Learning Basics"],
+    "tools": ["Visual Studio", "VS Code", "Android"],
+    "operatingSystems": ["Windows", "Linux"],
+    "softSkills": [
+      "Communication",
+      "Teamwork",
+      "Leadership",
+      "Problem Solving",
+      "Critical Thinking",
+      "Adaptability",
+      "Time Management",
+      "Creativity",
+      "Quick Learner"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institute": "FAMT, Ratnagiri",
+      "university": "Mumbai University",
+      "period": "2025 - Present",
+      "status": "Pursuing"
+    },
+    {
+      "degree": "B.Sc. Information Technology",
+      "institute": "ICSIT Sawarde",
+      "university": "Mumbai University",
+      "period": "2025",
+      "cgpa": "9.88"
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "title": "Glow Guide",
+      "category": "Web & Full Stack",
+      "technologies": ["ASP.NET", "SQL Server", "HTML", "CSS", "JavaScript"],
+      "description": "Beauty and skincare recommendation website with admin panel and product management."
+    },
+    {
+      "title": "Emotional Support ChatAI",
+      "category": "AI & Web",
+      "technologies": ["Node.js", "HTML", "CSS", "DeepSeek API"],
+      "description": "Chatbot created using DeepSeek API Key."
+    },
+    {
+      "title": "AI-Based Prediction of Microplastic Contamination in Water Bodies",
+      "category": "AI & ML",
+      "technologies": ["Python", "XGBoost", "Random Forest", "SHAP", "Streamlit"],
+      "description": "Predicts contamination risk using explainable AI and environmental data."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "NPTEL Certification in Cloud Computing",
+      "description": "Completed online course covering cloud concepts, virtualization, cloud services, and deployment models."
+    }
+  ],
+  "achievements": [
+    "Achieved 9.88 CGPA in B.Sc. Information Technology.",
+    "Developed multiple academic software projects.",
+    "Strong interest in AI, web development, and software engineering.",
+    "Active participant in technical learning and coding practice."
+  ]
+}

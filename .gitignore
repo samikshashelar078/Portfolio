@@ -1,0 +1,10 @@
+# Local-only secrets & environment files
+config.local.js
+.env
+.env.*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
